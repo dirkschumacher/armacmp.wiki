@@ -1,0 +1,1 @@
+Here we gather examples to figure out when and if `armacmp` actually helps making code run faster.
